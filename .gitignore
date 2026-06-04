@@ -1,0 +1,45 @@
+# ================================================================
+#  .gitignore — Projeto PICO (PlatformIO / Raspberry Pi Pico)
+# ================================================================
+
+# Diretorio de build gerado pelo PlatformIO
+.pio/
+
+# Pasta de dependencias de bibliotecas gerenciadas
+.piolibdeps/
+
+# Configuracoes locais do VSCode (especificas da maquina)
+.vscode/
+
+# Pasta de ambiente virtual Python (usado pelo PlatformIO)
+.env/
+.venv/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos temporarios de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs e arquivos de saida
+*.log
+*.out
+
+# Binarios compilados
+*.elf
+*.bin
+*.hex
+*.uf2
+
+# Arquivos de mapa de linker
+*.map
+
+# Arquivos de backup de editores
+*~
+*.swp
+*.swo
+*.bak
